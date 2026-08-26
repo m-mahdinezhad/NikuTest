@@ -1,0 +1,15 @@
+D:\nik0088\EmployeeManagementSystem\Identity.Application\obj\Debug\net8.0\Identity.Application.csproj.AssemblyReference.cache
+D:\nik0088\EmployeeManagementSystem\Identity.Application\obj\Debug\net8.0\Identity.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\nik0088\EmployeeManagementSystem\Identity.Application\obj\Debug\net8.0\Identity.Application.AssemblyInfoInputs.cache
+D:\nik0088\EmployeeManagementSystem\Identity.Application\obj\Debug\net8.0\Identity.Application.AssemblyInfo.cs
+D:\nik0088\EmployeeManagementSystem\Identity.Application\obj\Debug\net8.0\Identity.Application.csproj.CoreCompileInputs.cache
+D:\nik0088\EmployeeManagementSystem\Identity.Application\bin\Debug\net8.0\Identity.Application.deps.json
+D:\nik0088\EmployeeManagementSystem\Identity.Application\bin\Debug\net8.0\Identity.Application.dll
+D:\nik0088\EmployeeManagementSystem\Identity.Application\bin\Debug\net8.0\Identity.Application.pdb
+D:\nik0088\EmployeeManagementSystem\Identity.Application\bin\Debug\net8.0\Identity.Domain.dll
+D:\nik0088\EmployeeManagementSystem\Identity.Application\bin\Debug\net8.0\Identity.Domain.pdb
+D:\nik0088\EmployeeManagementSystem\Identity.Application\obj\Debug\net8.0\Identity.59D253F8.Up2Date
+D:\nik0088\EmployeeManagementSystem\Identity.Application\obj\Debug\net8.0\Identity.Application.dll
+D:\nik0088\EmployeeManagementSystem\Identity.Application\obj\Debug\net8.0\refint\Identity.Application.dll
+D:\nik0088\EmployeeManagementSystem\Identity.Application\obj\Debug\net8.0\Identity.Application.pdb
+D:\nik0088\EmployeeManagementSystem\Identity.Application\obj\Debug\net8.0\ref\Identity.Application.dll

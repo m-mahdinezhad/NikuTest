@@ -1,0 +1,15 @@
+D:\nik0088\EmployeeManagementSystem\Notification.Application\bin\Debug\net8.0\Notification.Application.deps.json
+D:\nik0088\EmployeeManagementSystem\Notification.Application\bin\Debug\net8.0\Notification.Application.dll
+D:\nik0088\EmployeeManagementSystem\Notification.Application\bin\Debug\net8.0\Notification.Application.pdb
+D:\nik0088\EmployeeManagementSystem\Notification.Application\bin\Debug\net8.0\notification.Domain.dll
+D:\nik0088\EmployeeManagementSystem\Notification.Application\bin\Debug\net8.0\notification.Domain.pdb
+D:\nik0088\EmployeeManagementSystem\Notification.Application\obj\Debug\net8.0\Notification.Application.csproj.AssemblyReference.cache
+D:\nik0088\EmployeeManagementSystem\Notification.Application\obj\Debug\net8.0\Notification.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\nik0088\EmployeeManagementSystem\Notification.Application\obj\Debug\net8.0\Notification.Application.AssemblyInfoInputs.cache
+D:\nik0088\EmployeeManagementSystem\Notification.Application\obj\Debug\net8.0\Notification.Application.AssemblyInfo.cs
+D:\nik0088\EmployeeManagementSystem\Notification.Application\obj\Debug\net8.0\Notification.Application.csproj.CoreCompileInputs.cache
+D:\nik0088\EmployeeManagementSystem\Notification.Application\obj\Debug\net8.0\Notifica.1404CAA7.Up2Date
+D:\nik0088\EmployeeManagementSystem\Notification.Application\obj\Debug\net8.0\Notification.Application.dll
+D:\nik0088\EmployeeManagementSystem\Notification.Application\obj\Debug\net8.0\refint\Notification.Application.dll
+D:\nik0088\EmployeeManagementSystem\Notification.Application\obj\Debug\net8.0\Notification.Application.pdb
+D:\nik0088\EmployeeManagementSystem\Notification.Application\obj\Debug\net8.0\ref\Notification.Application.dll

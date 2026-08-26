@@ -1,0 +1,16 @@
+﻿syntax = "proto3";
+
+option csharp_namespace = "Identity.API";
+
+service IdentityGrpc {
+  rpc CheckUserExists (UserRequest) returns (UserResponse);
+}
+
+message UserRequest {
+  string userId = 1;
+}
+
+message UserResponse {
+  bool exists = 1;
+  string fullName = 2;
+}

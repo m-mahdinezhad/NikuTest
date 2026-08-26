@@ -1,0 +1,11 @@
+D:\nik0088\EmployeeManagementSystem\employee.Domain\bin\Debug\net8.0\employee.Domain.deps.json
+D:\nik0088\EmployeeManagementSystem\employee.Domain\bin\Debug\net8.0\employee.Domain.dll
+D:\nik0088\EmployeeManagementSystem\employee.Domain\bin\Debug\net8.0\employee.Domain.pdb
+D:\nik0088\EmployeeManagementSystem\employee.Domain\obj\Debug\net8.0\employee.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\nik0088\EmployeeManagementSystem\employee.Domain\obj\Debug\net8.0\employee.Domain.AssemblyInfoInputs.cache
+D:\nik0088\EmployeeManagementSystem\employee.Domain\obj\Debug\net8.0\employee.Domain.AssemblyInfo.cs
+D:\nik0088\EmployeeManagementSystem\employee.Domain\obj\Debug\net8.0\employee.Domain.csproj.CoreCompileInputs.cache
+D:\nik0088\EmployeeManagementSystem\employee.Domain\obj\Debug\net8.0\employee.Domain.dll
+D:\nik0088\EmployeeManagementSystem\employee.Domain\obj\Debug\net8.0\refint\employee.Domain.dll
+D:\nik0088\EmployeeManagementSystem\employee.Domain\obj\Debug\net8.0\employee.Domain.pdb
+D:\nik0088\EmployeeManagementSystem\employee.Domain\obj\Debug\net8.0\ref\employee.Domain.dll

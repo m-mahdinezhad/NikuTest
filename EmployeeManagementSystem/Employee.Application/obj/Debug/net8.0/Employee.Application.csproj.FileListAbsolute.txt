@@ -1,0 +1,15 @@
+D:\nik0088\EmployeeManagementSystem\Employee.Application\obj\Debug\net8.0\Employee.Application.csproj.AssemblyReference.cache
+D:\nik0088\EmployeeManagementSystem\Employee.Application\obj\Debug\net8.0\Employee.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\nik0088\EmployeeManagementSystem\Employee.Application\obj\Debug\net8.0\Employee.Application.AssemblyInfoInputs.cache
+D:\nik0088\EmployeeManagementSystem\Employee.Application\obj\Debug\net8.0\Employee.Application.AssemblyInfo.cs
+D:\nik0088\EmployeeManagementSystem\Employee.Application\obj\Debug\net8.0\Employee.Application.csproj.CoreCompileInputs.cache
+D:\nik0088\EmployeeManagementSystem\Employee.Application\bin\Debug\net8.0\Employee.Application.deps.json
+D:\nik0088\EmployeeManagementSystem\Employee.Application\bin\Debug\net8.0\Employee.Application.dll
+D:\nik0088\EmployeeManagementSystem\Employee.Application\bin\Debug\net8.0\Employee.Application.pdb
+D:\nik0088\EmployeeManagementSystem\Employee.Application\bin\Debug\net8.0\employee.Domain.dll
+D:\nik0088\EmployeeManagementSystem\Employee.Application\bin\Debug\net8.0\employee.Domain.pdb
+D:\nik0088\EmployeeManagementSystem\Employee.Application\obj\Debug\net8.0\Employee.55D0FAD1.Up2Date
+D:\nik0088\EmployeeManagementSystem\Employee.Application\obj\Debug\net8.0\Employee.Application.dll
+D:\nik0088\EmployeeManagementSystem\Employee.Application\obj\Debug\net8.0\refint\Employee.Application.dll
+D:\nik0088\EmployeeManagementSystem\Employee.Application\obj\Debug\net8.0\Employee.Application.pdb
+D:\nik0088\EmployeeManagementSystem\Employee.Application\obj\Debug\net8.0\ref\Employee.Application.dll

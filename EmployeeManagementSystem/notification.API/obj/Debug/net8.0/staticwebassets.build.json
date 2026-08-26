@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "1WlxOR/V4w8irq0UHDDIhhbTja42OIps5zxSndOSIFY=",
+  "Source": "notification.API",
+  "BasePath": "_content/notification.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

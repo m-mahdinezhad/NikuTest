@@ -1,0 +1,73 @@
+﻿version: '3.8'
+
+services:
+
+  identity-db:
+    image: postgres:15
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: SecretPassword123
+      POSTGRES_DB: identity_service_db
+    ports:
+      - "5431:5432"
+
+  employee-db:
+    image: postgres:15
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: SecretPassword123
+      POSTGRES_DB: employee_service_db
+    ports:
+      - "5432:5432"
+
+  notification-db:
+    image: postgres:15
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: SecretPassword123
+      POSTGRES_DB: notification_service_db
+    ports:
+      - "5433:5432"
+
+  identity-api:
+    image: identity-service-api
+    build:
+      context: .
+      dockerfile: Identity.API/Dockerfile
+    environment:
+      - DB_CONNECTION_STRING=Host=identity-db;Database=identity_service_db;Username=admin;Password=SecretPassword123
+      - PORT=5001
+    ports:
+      - "5001:5001"
+    depends_on:
+      - identity-db
+
+  employee-api:
+    image: employee-service-api
+    build:
+      context: .
+      dockerfile: employee.API/Dockerfile
+    environment:
+      - DB_CONNECTION_STRING=Host=employee-db;Database=employee_service_db;Username=admin;Password=SecretPassword123
+      - PORT=5002
+      - IDENTITY_GRPC_ADDRESS=http://identity-api:5001
+      - NOTIFICATION_GRPC_ADDRESS=http://notification-api:5003
+    ports:
+      - "5002:5002"
+    depends_on:
+      - employee-db
+      - identity-api
+      - notification-api
+
+  notification-api:
+    image: notification-service-api
+    build:
+      context: .
+      dockerfile: notification.API/Dockerfile
+    environment:
+      - DB_CONNECTION_STRING=Host=notification-db;Database=notification_service_db;Username=admin;Password=SecretPassword123
+      - PORT=5003
+    ports:
+      - "5003:5003"
+    depends_on:
+      - notification-db

@@ -1,0 +1,11 @@
+D:\nik0088\EmployeeManagementSystem\notification.Domain\bin\Debug\net8.0\notification.Domain.deps.json
+D:\nik0088\EmployeeManagementSystem\notification.Domain\bin\Debug\net8.0\notification.Domain.dll
+D:\nik0088\EmployeeManagementSystem\notification.Domain\bin\Debug\net8.0\notification.Domain.pdb
+D:\nik0088\EmployeeManagementSystem\notification.Domain\obj\Debug\net8.0\notification.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\nik0088\EmployeeManagementSystem\notification.Domain\obj\Debug\net8.0\notification.Domain.AssemblyInfoInputs.cache
+D:\nik0088\EmployeeManagementSystem\notification.Domain\obj\Debug\net8.0\notification.Domain.AssemblyInfo.cs
+D:\nik0088\EmployeeManagementSystem\notification.Domain\obj\Debug\net8.0\notification.Domain.csproj.CoreCompileInputs.cache
+D:\nik0088\EmployeeManagementSystem\notification.Domain\obj\Debug\net8.0\notification.Domain.dll
+D:\nik0088\EmployeeManagementSystem\notification.Domain\obj\Debug\net8.0\refint\notification.Domain.dll
+D:\nik0088\EmployeeManagementSystem\notification.Domain\obj\Debug\net8.0\notification.Domain.pdb
+D:\nik0088\EmployeeManagementSystem\notification.Domain\obj\Debug\net8.0\ref\notification.Domain.dll

@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "5hZJKrBw7IeQw4mljB1JA5P2n1nglJzUJGlpcOPyPHs=",
+  "Source": "employee.API",
+  "BasePath": "_content/employee.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

@@ -1,0 +1,17 @@
+D:\nik0088\EmployeeManagementSystem\Identity.Infrastructure\bin\Debug\net8.0\Identity.Infrastructure.deps.json
+D:\nik0088\EmployeeManagementSystem\Identity.Infrastructure\bin\Debug\net8.0\Identity.Infrastructure.dll
+D:\nik0088\EmployeeManagementSystem\Identity.Infrastructure\bin\Debug\net8.0\Identity.Infrastructure.pdb
+D:\nik0088\EmployeeManagementSystem\Identity.Infrastructure\bin\Debug\net8.0\Identity.Domain.dll
+D:\nik0088\EmployeeManagementSystem\Identity.Infrastructure\bin\Debug\net8.0\Identity.Domain.pdb
+D:\nik0088\EmployeeManagementSystem\Identity.Infrastructure\obj\Debug\net8.0\Identity.Infrastructure.csproj.AssemblyReference.cache
+D:\nik0088\EmployeeManagementSystem\Identity.Infrastructure\obj\Debug\net8.0\Identity.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\nik0088\EmployeeManagementSystem\Identity.Infrastructure\obj\Debug\net8.0\Identity.Infrastructure.AssemblyInfoInputs.cache
+D:\nik0088\EmployeeManagementSystem\Identity.Infrastructure\obj\Debug\net8.0\Identity.Infrastructure.AssemblyInfo.cs
+D:\nik0088\EmployeeManagementSystem\Identity.Infrastructure\obj\Debug\net8.0\Identity.Infrastructure.csproj.CoreCompileInputs.cache
+D:\nik0088\EmployeeManagementSystem\Identity.Infrastructure\obj\Debug\net8.0\Identity.9C1318B7.Up2Date
+D:\nik0088\EmployeeManagementSystem\Identity.Infrastructure\obj\Debug\net8.0\Identity.Infrastructure.dll
+D:\nik0088\EmployeeManagementSystem\Identity.Infrastructure\obj\Debug\net8.0\refint\Identity.Infrastructure.dll
+D:\nik0088\EmployeeManagementSystem\Identity.Infrastructure\obj\Debug\net8.0\Identity.Infrastructure.pdb
+D:\nik0088\EmployeeManagementSystem\Identity.Infrastructure\obj\Debug\net8.0\ref\Identity.Infrastructure.dll
+D:\nik0088\EmployeeManagementSystem\Identity.Infrastructure\bin\Debug\net8.0\Identity.Application.dll
+D:\nik0088\EmployeeManagementSystem\Identity.Infrastructure\bin\Debug\net8.0\Identity.Application.pdb

@@ -1,0 +1,628 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\nik0088\\EmployeeManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BBF5832A-31AB-4863-B139-93E994BED993}|employee.Domain\\employee.Domain.csproj|d:\\nik0088\\employeemanagementsystem\\employee.domain\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBF5832A-31AB-4863-B139-93E994BED993}|employee.Domain\\employee.Domain.csproj|solutionrelative:employee.domain\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B9E7C82-18A1-4C3E-BB96-E85FB118A41A}|employee.API\\employee.API.csproj|d:\\nik0088\\employeemanagementsystem\\employee.api\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B9E7C82-18A1-4C3E-BB96-E85FB118A41A}|employee.API\\employee.API.csproj|solutionrelative:employee.api\\controllers\\employeescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{933DB9B7-231E-4B7D-92F9-81CAEAEDDAC3}|Solution Items{933DB9B7-231E-4B7D-92F9-81CAEAEDDAC3}|D:\\nik0088\\EmployeeManagementSystem\\docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{933DB9B7-231E-4B7D-92F9-81CAEAEDDAC3}|Solution Items{933DB9B7-231E-4B7D-92F9-81CAEAEDDAC3}|solutionrelative:docker-compose.yml||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E9D621C-857D-4DC1-A5C1-B502FFFF0A59}|Identity.Infrastructure\\Identity.Infrastructure.csproj|d:\\nik0088\\employeemanagementsystem\\identity.infrastructure\\migrations\\20260823073422_initialidentitydb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E9D621C-857D-4DC1-A5C1-B502FFFF0A59}|Identity.Infrastructure\\Identity.Infrastructure.csproj|solutionrelative:identity.infrastructure\\migrations\\20260823073422_initialidentitydb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E9D621C-857D-4DC1-A5C1-B502FFFF0A59}|Identity.Infrastructure\\Identity.Infrastructure.csproj|d:\\nik0088\\employeemanagementsystem\\identity.infrastructure\\migrations\\identitydbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E9D621C-857D-4DC1-A5C1-B502FFFF0A59}|Identity.Infrastructure\\Identity.Infrastructure.csproj|solutionrelative:identity.infrastructure\\migrations\\identitydbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E9D621C-857D-4DC1-A5C1-B502FFFF0A59}|Identity.Infrastructure\\Identity.Infrastructure.csproj|d:\\nik0088\\employeemanagementsystem\\identity.infrastructure\\identitydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E9D621C-857D-4DC1-A5C1-B502FFFF0A59}|Identity.Infrastructure\\Identity.Infrastructure.csproj|solutionrelative:identity.infrastructure\\identitydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD7A8403-747E-4861-9EE1-E86B353BB20D}|notification.API\\notification.API.csproj|d:\\nik0088\\employeemanagementsystem\\notification.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AD7A8403-747E-4861-9EE1-E86B353BB20D}|notification.API\\notification.API.csproj|solutionrelative:notification.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD7A8403-747E-4861-9EE1-E86B353BB20D}|notification.API\\notification.API.csproj|d:\\nik0088\\employeemanagementsystem\\notification.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AD7A8403-747E-4861-9EE1-E86B353BB20D}|notification.API\\notification.API.csproj|solutionrelative:notification.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD7A8403-747E-4861-9EE1-E86B353BB20D}|notification.API\\notification.API.csproj|d:\\nik0088\\employeemanagementsystem\\notification.api\\dockerfile.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AD7A8403-747E-4861-9EE1-E86B353BB20D}|notification.API\\notification.API.csproj|solutionrelative:notification.api\\dockerfile.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{933DB9B7-231E-4B7D-92F9-81CAEAEDDAC3}|Solution Items{933DB9B7-231E-4B7D-92F9-81CAEAEDDAC3}|D:\\nik0088\\EmployeeManagementSystem\\README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{933DB9B7-231E-4B7D-92F9-81CAEAEDDAC3}|Solution Items{933DB9B7-231E-4B7D-92F9-81CAEAEDDAC3}|solutionrelative:README.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD7A8403-747E-4861-9EE1-E86B353BB20D}|notification.API\\notification.API.csproj|d:\\nik0088\\employeemanagementsystem\\notification.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD7A8403-747E-4861-9EE1-E86B353BB20D}|notification.API\\notification.API.csproj|solutionrelative:notification.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD7A8403-747E-4861-9EE1-E86B353BB20D}|notification.API\\notification.API.csproj|d:\\nik0088\\employeemanagementsystem\\notification.api\\notification.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AD7A8403-747E-4861-9EE1-E86B353BB20D}|notification.API\\notification.API.csproj|solutionrelative:notification.api\\notification.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7043C92C-DD11-45AC-B8D6-B55E1292B2CD}|notification.Infrastructure\\notification.Infrastructure.csproj|d:\\nik0088\\employeemanagementsystem\\notification.infrastructure\\notification.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7043C92C-DD11-45AC-B8D6-B55E1292B2CD}|notification.Infrastructure\\notification.Infrastructure.csproj|solutionrelative:notification.infrastructure\\notification.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4312C57-FD44-436E-9D06-5E5CDCBE0939}|notification.Domain\\notification.Domain.csproj|d:\\nik0088\\employeemanagementsystem\\notification.domain\\notification.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B4312C57-FD44-436E-9D06-5E5CDCBE0939}|notification.Domain\\notification.Domain.csproj|solutionrelative:notification.domain\\notification.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E9D621C-857D-4DC1-A5C1-B502FFFF0A59}|Identity.Infrastructure\\Identity.Infrastructure.csproj|d:\\nik0088\\employeemanagementsystem\\identity.infrastructure\\identity.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1E9D621C-857D-4DC1-A5C1-B502FFFF0A59}|Identity.Infrastructure\\Identity.Infrastructure.csproj|solutionrelative:identity.infrastructure\\identity.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3240261D-792C-4B52-9888-9AACBF4BDEA5}|Identity.API\\Identity.API.csproj|d:\\nik0088\\employeemanagementsystem\\identity.api\\identity.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3240261D-792C-4B52-9888-9AACBF4BDEA5}|Identity.API\\Identity.API.csproj|solutionrelative:identity.api\\identity.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BF7A2A0-B622-4AEF-8ABF-9570D338F656}|employee.Infrastructure\\employee.Infrastructure.csproj|d:\\nik0088\\employeemanagementsystem\\employee.infrastructure\\employeedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BF7A2A0-B622-4AEF-8ABF-9570D338F656}|employee.Infrastructure\\employee.Infrastructure.csproj|solutionrelative:employee.infrastructure\\employeedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BF7A2A0-B622-4AEF-8ABF-9570D338F656}|employee.Infrastructure\\employee.Infrastructure.csproj|d:\\nik0088\\employeemanagementsystem\\employee.infrastructure\\employee.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5BF7A2A0-B622-4AEF-8ABF-9570D338F656}|employee.Infrastructure\\employee.Infrastructure.csproj|solutionrelative:employee.infrastructure\\employee.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBF5832A-31AB-4863-B139-93E994BED993}|employee.Domain\\employee.Domain.csproj|d:\\nik0088\\employeemanagementsystem\\employee.domain\\models\\employeepreferences.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBF5832A-31AB-4863-B139-93E994BED993}|employee.Domain\\employee.Domain.csproj|solutionrelative:employee.domain\\models\\employeepreferences.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBF5832A-31AB-4863-B139-93E994BED993}|employee.Domain\\employee.Domain.csproj|d:\\nik0088\\employeemanagementsystem\\employee.domain\\employee.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{BBF5832A-31AB-4863-B139-93E994BED993}|employee.Domain\\employee.Domain.csproj|solutionrelative:employee.domain\\employee.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B9E7C82-18A1-4C3E-BB96-E85FB118A41A}|employee.API\\employee.API.csproj|d:\\nik0088\\employeemanagementsystem\\employee.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4B9E7C82-18A1-4C3E-BB96-E85FB118A41A}|employee.API\\employee.API.csproj|solutionrelative:employee.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B9E7C82-18A1-4C3E-BB96-E85FB118A41A}|employee.API\\employee.API.csproj|d:\\nik0088\\employeemanagementsystem\\employee.api\\employee.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{4B9E7C82-18A1-4C3E-BB96-E85FB118A41A}|employee.API\\employee.API.csproj|solutionrelative:employee.api\\employee.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3240261D-792C-4B52-9888-9AACBF4BDEA5}|Identity.API\\Identity.API.csproj|d:\\nik0088\\employeemanagementsystem\\identity.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3240261D-792C-4B52-9888-9AACBF4BDEA5}|Identity.API\\Identity.API.csproj|solutionrelative:identity.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3240261D-792C-4B52-9888-9AACBF4BDEA5}|Identity.API\\Identity.API.csproj|d:\\nik0088\\employeemanagementsystem\\identity.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3240261D-792C-4B52-9888-9AACBF4BDEA5}|Identity.API\\Identity.API.csproj|solutionrelative:identity.api\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E0FFD97-5EA2-48F4-A321-D2299E3D1361}|Identity.Domain\\Identity.Domain.csproj|d:\\nik0088\\employeemanagementsystem\\identity.domain\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E0FFD97-5EA2-48F4-A321-D2299E3D1361}|Identity.Domain\\Identity.Domain.csproj|solutionrelative:identity.domain\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7043C92C-DD11-45AC-B8D6-B55E1292B2CD}|notification.Infrastructure\\notification.Infrastructure.csproj|d:\\nik0088\\employeemanagementsystem\\notification.infrastructure\\notificationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7043C92C-DD11-45AC-B8D6-B55E1292B2CD}|notification.Infrastructure\\notification.Infrastructure.csproj|solutionrelative:notification.infrastructure\\notificationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B9E7C82-18A1-4C3E-BB96-E85FB118A41A}|employee.API\\employee.API.csproj|d:\\nik0088\\employeemanagementsystem\\employee.api\\dockerfile.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{4B9E7C82-18A1-4C3E-BB96-E85FB118A41A}|employee.API\\employee.API.csproj|solutionrelative:employee.api\\dockerfile.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3240261D-792C-4B52-9888-9AACBF4BDEA5}|Identity.API\\Identity.API.csproj|d:\\nik0088\\employeemanagementsystem\\identity.api\\dockerfile.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{3240261D-792C-4B52-9888-9AACBF4BDEA5}|Identity.API\\Identity.API.csproj|solutionrelative:identity.api\\dockerfile.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4312C57-FD44-436E-9D06-5E5CDCBE0939}|notification.Domain\\notification.Domain.csproj|d:\\nik0088\\employeemanagementsystem\\notification.domain\\models\\notificationlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4312C57-FD44-436E-9D06-5E5CDCBE0939}|notification.Domain\\notification.Domain.csproj|solutionrelative:notification.domain\\models\\notificationlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4B9E7C82-18A1-4C3E-BB96-E85FB118A41A}|employee.API\\employee.API.csproj|d:\\nik0088\\employeemanagementsystem\\employee.api\\employee.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4B9E7C82-18A1-4C3E-BB96-E85FB118A41A}|employee.API\\employee.API.csproj|solutionrelative:employee.api\\employee.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3240261D-792C-4B52-9888-9AACBF4BDEA5}|Identity.API\\Identity.API.csproj|d:\\nik0088\\employeemanagementsystem\\identity.api\\protos\\identity.proto||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{3240261D-792C-4B52-9888-9AACBF4BDEA5}|Identity.API\\Identity.API.csproj|solutionrelative:identity.api\\protos\\identity.proto||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7043C92C-DD11-45AC-B8D6-B55E1292B2CD}|notification.Infrastructure\\notification.Infrastructure.csproj|d:\\nik0088\\employeemanagementsystem\\notification.infrastructure\\migrations\\20260823082331_initialnotificationdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7043C92C-DD11-45AC-B8D6-B55E1292B2CD}|notification.Infrastructure\\notification.Infrastructure.csproj|solutionrelative:notification.infrastructure\\migrations\\20260823082331_initialnotificationdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BF7A2A0-B622-4AEF-8ABF-9570D338F656}|employee.Infrastructure\\employee.Infrastructure.csproj|d:\\nik0088\\employeemanagementsystem\\employee.infrastructure\\migrations\\20260823080809_initialemployeedb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BF7A2A0-B622-4AEF-8ABF-9570D338F656}|employee.Infrastructure\\employee.Infrastructure.csproj|solutionrelative:employee.infrastructure\\migrations\\20260823080809_initialemployeedb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\nik0088\\EmployeeManagementSystem\\Identity.API\\DTOs\\UserDtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Identity.API\\DTOs\\UserDtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\nik0088\\EmployeeManagementSystem\\employee.API\\DTOs\\EmployeeDtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:employee.API\\DTOs\\EmployeeDtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\nik0088\\EmployeeManagementSystem\\employee.API\\IdentityClientMock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:employee.API\\IdentityClientMock.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\nik0088\\EmployeeManagementSystem\\employee.Domain\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "employee.Domain\\Models\\Employee.cs",
+              "ToolTip": "D:\\nik0088\\EmployeeManagementSystem\\employee.Domain\\Models\\Employee.cs",
+              "RelativeToolTip": "employee.Domain\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-23T07:44:49.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\nik0088\\EmployeeManagementSystem\\notification.API\\Program.cs",
+              "RelativeDocumentMoniker": "notification.API\\Program.cs",
+              "ToolTip": "D:\\nik0088\\EmployeeManagementSystem\\notification.API\\Program.cs",
+              "RelativeToolTip": "notification.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-23T08:18:59.726Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IdentityDbContext.cs",
+              "DocumentMoniker": "D:\\nik0088\\EmployeeManagementSystem\\Identity.Infrastructure\\IdentityDbContext.cs",
+              "RelativeDocumentMoniker": "Identity.Infrastructure\\IdentityDbContext.cs",
+              "ToolTip": "D:\\nik0088\\EmployeeManagementSystem\\Identity.Infrastructure\\IdentityDbContext.cs",
+              "RelativeToolTip": "Identity.Infrastructure\\IdentityDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-23T04:57:53.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeesController.cs",
+              "DocumentMoniker": "D:\\nik0088\\EmployeeManagementSystem\\employee.API\\Controllers\\EmployeesController.cs",
+              "RelativeDocumentMoniker": "employee.API\\Controllers\\EmployeesController.cs",
+              "ToolTip": "D:\\nik0088\\EmployeeManagementSystem\\employee.API\\Controllers\\EmployeesController.cs",
+              "RelativeToolTip": "employee.API\\Controllers\\EmployeesController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-23T07:55:54.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IdentityDbContextModelSnapshot.cs",
+              "DocumentMoniker": "D:\\nik0088\\EmployeeManagementSystem\\Identity.Infrastructure\\Migrations\\IdentityDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Identity.Infrastructure\\Migrations\\IdentityDbContextModelSnapshot.cs",
+              "ToolTip": "D:\\nik0088\\EmployeeManagementSystem\\Identity.Infrastructure\\Migrations\\IdentityDbContextModelSnapshot.cs",
+              "RelativeToolTip": "Identity.Infrastructure\\Migrations\\IdentityDbContextModelSnapshot.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-23T11:49:33.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20260823073422_InitialIdentityDb.cs",
+              "DocumentMoniker": "D:\\nik0088\\EmployeeManagementSystem\\Identity.Infrastructure\\Migrations\\20260823073422_InitialIdentityDb.cs",
+              "RelativeDocumentMoniker": "Identity.Infrastructure\\Migrations\\20260823073422_InitialIdentityDb.cs",
+              "ToolTip": "D:\\nik0088\\EmployeeManagementSystem\\Identity.Infrastructure\\Migrations\\20260823073422_InitialIdentityDb.cs",
+              "RelativeToolTip": "Identity.Infrastructure\\Migrations\\20260823073422_InitialIdentityDb.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAABUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-23T07:34:22.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "docker-compose.yml",
+              "DocumentMoniker": "D:\\nik0088\\EmployeeManagementSystem\\docker-compose.yml",
+              "RelativeDocumentMoniker": "docker-compose.yml",
+              "ToolTip": "D:\\nik0088\\EmployeeManagementSystem\\docker-compose.yml",
+              "RelativeToolTip": "docker-compose.yml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2026-08-23T08:32:15.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\nik0088\\EmployeeManagementSystem\\notification.API\\appsettings.json",
+              "RelativeDocumentMoniker": "notification.API\\appsettings.json",
+              "ToolTip": "D:\\nik0088\\EmployeeManagementSystem\\notification.API\\appsettings.json",
+              "RelativeToolTip": "notification.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-08-23T12:03:19.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "notification.API.csproj",
+              "DocumentMoniker": "D:\\nik0088\\EmployeeManagementSystem\\notification.API\\notification.API.csproj",
+              "RelativeDocumentMoniker": "notification.API\\notification.API.csproj",
+              "ToolTip": "D:\\nik0088\\EmployeeManagementSystem\\notification.API\\notification.API.csproj",
+              "RelativeToolTip": "notification.API\\notification.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-23T08:16:57.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "README.md",
+              "DocumentMoniker": "D:\\nik0088\\EmployeeManagementSystem\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "D:\\nik0088\\EmployeeManagementSystem\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-08-23T12:02:49.529Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "D:\\nik0088\\EmployeeManagementSystem\\notification.API\\Dockerfile",
+              "RelativeDocumentMoniker": "notification.API\\Dockerfile",
+              "ToolTip": "D:\\nik0088\\EmployeeManagementSystem\\notification.API\\Dockerfile",
+              "RelativeToolTip": "notification.API\\Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-08-23T12:03:20.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "notification.Infrastructure.csproj",
+              "DocumentMoniker": "D:\\nik0088\\EmployeeManagementSystem\\notification.Infrastructure\\notification.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "notification.Infrastructure\\notification.Infrastructure.csproj",
+              "ToolTip": "D:\\nik0088\\EmployeeManagementSystem\\notification.Infrastructure\\notification.Infrastructure.csproj",
+              "RelativeToolTip": "notification.Infrastructure\\notification.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-23T12:01:21.801Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "notification.Domain.csproj",
+              "DocumentMoniker": "D:\\nik0088\\EmployeeManagementSystem\\notification.Domain\\notification.Domain.csproj",
+              "RelativeDocumentMoniker": "notification.Domain\\notification.Domain.csproj",
+              "ToolTip": "D:\\nik0088\\EmployeeManagementSystem\\notification.Domain\\notification.Domain.csproj",
+              "RelativeToolTip": "notification.Domain\\notification.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-23T12:01:20.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Identity.Infrastructure.csproj",
+              "DocumentMoniker": "D:\\nik0088\\EmployeeManagementSystem\\Identity.Infrastructure\\Identity.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "Identity.Infrastructure\\Identity.Infrastructure.csproj",
+              "ToolTip": "D:\\nik0088\\EmployeeManagementSystem\\Identity.Infrastructure\\Identity.Infrastructure.csproj",
+              "RelativeToolTip": "Identity.Infrastructure\\Identity.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-23T12:00:56.698Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Dockerfile.txt",
+              "DocumentMoniker": "D:\\nik0088\\EmployeeManagementSystem\\notification.API\\Dockerfile.txt",
+              "RelativeDocumentMoniker": "notification.API\\Dockerfile.txt",
+              "ToolTip": "D:\\nik0088\\EmployeeManagementSystem\\notification.API\\Dockerfile.txt",
+              "RelativeToolTip": "notification.API\\Dockerfile.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-08-23T08:34:32.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "employee.Infrastructure.csproj",
+              "DocumentMoniker": "D:\\nik0088\\EmployeeManagementSystem\\employee.Infrastructure\\employee.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "employee.Infrastructure\\employee.Infrastructure.csproj",
+              "ToolTip": "D:\\nik0088\\EmployeeManagementSystem\\employee.Infrastructure\\employee.Infrastructure.csproj",
+              "RelativeToolTip": "employee.Infrastructure\\employee.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-23T12:00:31.848Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "employee.Domain.csproj",
+              "DocumentMoniker": "D:\\nik0088\\EmployeeManagementSystem\\employee.Domain\\employee.Domain.csproj",
+              "RelativeDocumentMoniker": "employee.Domain\\employee.Domain.csproj",
+              "ToolTip": "D:\\nik0088\\EmployeeManagementSystem\\employee.Domain\\employee.Domain.csproj",
+              "RelativeToolTip": "employee.Domain\\employee.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-23T12:00:05.504Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "employee.API.http",
+              "DocumentMoniker": "D:\\nik0088\\EmployeeManagementSystem\\employee.API\\employee.API.http",
+              "RelativeDocumentMoniker": "employee.API\\employee.API.http",
+              "ToolTip": "D:\\nik0088\\EmployeeManagementSystem\\employee.API\\employee.API.http",
+              "RelativeToolTip": "employee.API\\employee.API.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2026-08-23T11:59:30.83Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\nik0088\\EmployeeManagementSystem\\Identity.API\\Program.cs",
+              "RelativeDocumentMoniker": "Identity.API\\Program.cs",
+              "ToolTip": "D:\\nik0088\\EmployeeManagementSystem\\Identity.API\\Program.cs",
+              "RelativeToolTip": "Identity.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-23T05:28:51.195Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "D:\\nik0088\\EmployeeManagementSystem\\Identity.API\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "Identity.API\\Controllers\\UsersController.cs",
+              "ToolTip": "D:\\nik0088\\EmployeeManagementSystem\\Identity.API\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "Identity.API\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-23T11:53:03.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "UserDtos.cs",
+              "DocumentMoniker": "D:\\nik0088\\EmployeeManagementSystem\\Identity.API\\DTOs\\UserDtos.cs",
+              "RelativeDocumentMoniker": "Identity.API\\DTOs\\UserDtos.cs",
+              "ToolTip": "D:\\nik0088\\EmployeeManagementSystem\\Identity.API\\DTOs\\UserDtos.cs",
+              "RelativeToolTip": "Identity.API\\DTOs\\UserDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-23T05:14:47.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "EmployeeDbContext.cs",
+              "DocumentMoniker": "D:\\nik0088\\EmployeeManagementSystem\\employee.Infrastructure\\EmployeeDbContext.cs",
+              "RelativeDocumentMoniker": "employee.Infrastructure\\EmployeeDbContext.cs",
+              "ToolTip": "D:\\nik0088\\EmployeeManagementSystem\\employee.Infrastructure\\EmployeeDbContext.cs",
+              "RelativeToolTip": "employee.Infrastructure\\EmployeeDbContext.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-23T07:47:38.233Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Identity.API.csproj",
+              "DocumentMoniker": "D:\\nik0088\\EmployeeManagementSystem\\Identity.API\\Identity.API.csproj",
+              "RelativeDocumentMoniker": "Identity.API\\Identity.API.csproj",
+              "ToolTip": "D:\\nik0088\\EmployeeManagementSystem\\Identity.API\\Identity.API.csproj",
+              "RelativeToolTip": "Identity.API\\Identity.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-23T07:16:16.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "EmployeePreferences.cs",
+              "DocumentMoniker": "D:\\nik0088\\EmployeeManagementSystem\\employee.Domain\\Models\\EmployeePreferences.cs",
+              "RelativeDocumentMoniker": "employee.Domain\\Models\\EmployeePreferences.cs",
+              "ToolTip": "D:\\nik0088\\EmployeeManagementSystem\\employee.Domain\\Models\\EmployeePreferences.cs",
+              "RelativeToolTip": "employee.Domain\\Models\\EmployeePreferences.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-23T07:44:13.8Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\nik0088\\EmployeeManagementSystem\\Identity.Domain\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Identity.Domain\\Models\\User.cs",
+              "ToolTip": "D:\\nik0088\\EmployeeManagementSystem\\Identity.Domain\\Models\\User.cs",
+              "RelativeToolTip": "Identity.Domain\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-23T11:38:54.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\nik0088\\EmployeeManagementSystem\\employee.API\\Program.cs",
+              "RelativeDocumentMoniker": "employee.API\\Program.cs",
+              "ToolTip": "D:\\nik0088\\EmployeeManagementSystem\\employee.API\\Program.cs",
+              "RelativeToolTip": "employee.API\\Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAgwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-23T08:00:21.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "EmployeeDtos.cs",
+              "DocumentMoniker": "D:\\nik0088\\EmployeeManagementSystem\\employee.API\\DTOs\\EmployeeDtos.cs",
+              "RelativeDocumentMoniker": "employee.API\\DTOs\\EmployeeDtos.cs",
+              "ToolTip": "D:\\nik0088\\EmployeeManagementSystem\\employee.API\\DTOs\\EmployeeDtos.cs",
+              "RelativeToolTip": "employee.API\\DTOs\\EmployeeDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-23T07:54:32.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Dockerfile.txt",
+              "DocumentMoniker": "D:\\nik0088\\EmployeeManagementSystem\\employee.API\\Dockerfile.txt",
+              "RelativeDocumentMoniker": "employee.API\\Dockerfile.txt",
+              "ToolTip": "D:\\nik0088\\EmployeeManagementSystem\\employee.API\\Dockerfile.txt",
+              "RelativeToolTip": "employee.API\\Dockerfile.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-08-23T08:37:46.348Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Dockerfile.txt",
+              "DocumentMoniker": "D:\\nik0088\\EmployeeManagementSystem\\Identity.API\\Dockerfile.txt",
+              "RelativeDocumentMoniker": "Identity.API\\Dockerfile.txt",
+              "ToolTip": "D:\\nik0088\\EmployeeManagementSystem\\Identity.API\\Dockerfile.txt",
+              "RelativeToolTip": "Identity.API\\Dockerfile.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-08-23T08:36:39.271Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "20260823082331_InitialNotificationDb.cs",
+              "DocumentMoniker": "D:\\nik0088\\EmployeeManagementSystem\\notification.Infrastructure\\Migrations\\20260823082331_InitialNotificationDb.cs",
+              "RelativeDocumentMoniker": "notification.Infrastructure\\Migrations\\20260823082331_InitialNotificationDb.cs",
+              "ToolTip": "D:\\nik0088\\EmployeeManagementSystem\\notification.Infrastructure\\Migrations\\20260823082331_InitialNotificationDb.cs",
+              "RelativeToolTip": "notification.Infrastructure\\Migrations\\20260823082331_InitialNotificationDb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-23T08:23:31.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "NotificationDbContext.cs",
+              "DocumentMoniker": "D:\\nik0088\\EmployeeManagementSystem\\notification.Infrastructure\\NotificationDbContext.cs",
+              "RelativeDocumentMoniker": "notification.Infrastructure\\NotificationDbContext.cs",
+              "ToolTip": "D:\\nik0088\\EmployeeManagementSystem\\notification.Infrastructure\\NotificationDbContext.cs",
+              "RelativeToolTip": "notification.Infrastructure\\NotificationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-23T08:15:47.726Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "NotificationLog.cs",
+              "DocumentMoniker": "D:\\nik0088\\EmployeeManagementSystem\\notification.Domain\\Models\\NotificationLog.cs",
+              "RelativeDocumentMoniker": "notification.Domain\\Models\\NotificationLog.cs",
+              "ToolTip": "D:\\nik0088\\EmployeeManagementSystem\\notification.Domain\\Models\\NotificationLog.cs",
+              "RelativeToolTip": "notification.Domain\\Models\\NotificationLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-23T08:13:19.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "20260823080809_InitialEmployeeDb.cs",
+              "DocumentMoniker": "D:\\nik0088\\EmployeeManagementSystem\\employee.Infrastructure\\Migrations\\20260823080809_InitialEmployeeDb.cs",
+              "RelativeDocumentMoniker": "employee.Infrastructure\\Migrations\\20260823080809_InitialEmployeeDb.cs",
+              "ToolTip": "D:\\nik0088\\EmployeeManagementSystem\\employee.Infrastructure\\Migrations\\20260823080809_InitialEmployeeDb.cs",
+              "RelativeToolTip": "employee.Infrastructure\\Migrations\\20260823080809_InitialEmployeeDb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-23T08:08:09.764Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "IdentityClientMock.cs",
+              "DocumentMoniker": "D:\\nik0088\\EmployeeManagementSystem\\employee.API\\IdentityClientMock.cs",
+              "RelativeDocumentMoniker": "employee.API\\IdentityClientMock.cs",
+              "ToolTip": "D:\\nik0088\\EmployeeManagementSystem\\employee.API\\IdentityClientMock.cs",
+              "RelativeToolTip": "employee.API\\IdentityClientMock.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAiwAgAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-23T07:51:54.871Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "employee.API.csproj",
+              "DocumentMoniker": "D:\\nik0088\\EmployeeManagementSystem\\employee.API\\employee.API.csproj",
+              "RelativeDocumentMoniker": "employee.API\\employee.API.csproj",
+              "ToolTip": "D:\\nik0088\\EmployeeManagementSystem\\employee.API\\employee.API.csproj",
+              "RelativeToolTip": "employee.API\\employee.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-08-23T07:51:00.269Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "identity.proto",
+              "DocumentMoniker": "D:\\nik0088\\EmployeeManagementSystem\\Identity.API\\Protos\\identity.proto",
+              "RelativeDocumentMoniker": "Identity.API\\Protos\\identity.proto",
+              "ToolTip": "D:\\nik0088\\EmployeeManagementSystem\\Identity.API\\Protos\\identity.proto",
+              "RelativeToolTip": "Identity.API\\Protos\\identity.proto",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003853|",
+              "WhenOpened": "2026-08-23T05:07:57.23Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 1389,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
